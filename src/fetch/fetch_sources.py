@@ -64,7 +64,9 @@ def sha256_of(path: Path) -> str:
 def download(url: str, dest: Path, fmt: str) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(dest.suffix + ".part")
-    with requests.get(url, headers={"User-Agent": USER_AGENT}, stream=True, timeout=300) as r:
+    headers = {"User-Agent": USER_AGENT, "Accept-Language": "en-CA,en;q=0.9",
+               "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8"}
+    with requests.get(url, headers=headers, stream=True, timeout=300) as r:
         r.raise_for_status()
         with tmp.open("wb") as f:
             for chunk in r.iter_content(1 << 20):

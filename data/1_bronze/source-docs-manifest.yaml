@@ -1,5 +1,5 @@
 manifest_version: 3
-updated_at: '2026-11-27'
+updated_at: '2026-11-28'
 documents:
 - id: fed-canada-public-accounts-2025-26-vol1
   level: federal
@@ -676,7 +676,7 @@ documents:
     retrieved_at: '2026-11-27'
     publisher: City of Vancouver
   download:
-    method: script
+    method: manual
   storage:
     relpath: municipal/vancouver-bc/2025-annual-financial-report.pdf
   file:
@@ -685,7 +685,8 @@ documents:
   tags:
   - municipal
   - annual_report
-  notes: Found by src/fetch/scan_municipal_sources.py via url_template.
+  notes: vancouver.ca refuses scripted downloads (403; a HEAD check works). Download by browser to data/1_bronze/municipal/vancouver-bc/2025-annual-financial-report.pdf,
+    then run fetch_sources.py --record.
 - id: mun-toronto-on-annual-report-2025
   level: municipal
   jurisdiction:
@@ -706,7 +707,7 @@ documents:
     language: en
   source:
     url: https://www.toronto.ca/wp-content/uploads/2026/08/8df0-2025-CoT-Annual-Financial-Report.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Toronto
   download:
     method: script
@@ -714,7 +715,9 @@ documents:
     relpath: municipal/toronto-on/8df0-2025-CoT-Annual-Financial-Report.pdf
   file:
     format: pdf
-  status: planned
+    sha256: 542b1d77f743c4804056d67fd498d79642ca481c70440a80b295c771844dba2a
+    bytes: 8148107
+  status: downloaded
   tags:
   - municipal
   - annual_report
@@ -739,7 +742,7 @@ documents:
     language: en
   source:
     url: https://www.toronto.ca/wp-content/uploads/2026/08/8f33-2025-CoT-Consolidated-Financial-Statements.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Toronto
   download:
     method: script
@@ -747,7 +750,9 @@ documents:
     relpath: municipal/toronto-on/8f33-2025-CoT-Consolidated-Financial-Statements.pdf
   file:
     format: pdf
-  status: planned
+    sha256: 7c16ceb3f1390778414944c8bf0cddea91a3383b50b43fb0a9ed43c68a47c10a
+    bytes: 1127433
+  status: downloaded
   tags:
   - municipal
   - financial_statement
@@ -772,7 +777,7 @@ documents:
     language: en
   source:
     url: https://documents.ottawa.ca/sites/default/files/EN%20-%202024%20Annual%20Report.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Ottawa
   download:
     method: script
@@ -780,7 +785,9 @@ documents:
     relpath: municipal/ottawa-on/EN - 2024 Annual Report.pdf
   file:
     format: pdf
-  status: planned
+    sha256: 848db0781b9c4502064ab57a5f2d774475b8e6b2b91c1e95ce5e6b64f8b4c1fd
+    bytes: 4982171
+  status: downloaded
   tags:
   - municipal
   - annual_report
@@ -805,7 +812,7 @@ documents:
     language: en
   source:
     url: https://documents.ottawa.ca/sites/default/files/EN%20-%202024%20Financial%20Statement-AODA.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Ottawa
   download:
     method: script
@@ -813,7 +820,9 @@ documents:
     relpath: municipal/ottawa-on/EN - 2024 Financial Statement-AODA.pdf
   file:
     format: pdf
-  status: planned
+    sha256: 314de6f5462620acfcad836b83cfe4e4f1ccfd0553e19b8630f3e770a17b4b89
+    bytes: 974611
+  status: downloaded
   tags:
   - municipal
   - financial_statement
@@ -838,7 +847,7 @@ documents:
     language: en
   source:
     url: https://www.calgary.ca/content/dam/www/cfod/finance/documents/2025-Annual-Financial-Report.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Calgary
   download:
     method: script
@@ -846,7 +855,9 @@ documents:
     relpath: municipal/calgary-ab/2025-Annual-Financial-Report.pdf
   file:
     format: pdf
-  status: planned
+    sha256: 0ed777877adaa683ac42478038b9dd04ba71c245ffd8708ebe6f229931e6fe7e
+    bytes: 4208443
+  status: downloaded
   tags:
   - municipal
   - annual_report
@@ -872,7 +883,7 @@ documents:
     language: en
   source:
     url: https://www.edmonton.ca/sites/default/files/public-files/documents/financial-annual-report-2025-compressed_0.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Edmonton
   download:
     method: script
@@ -880,7 +891,9 @@ documents:
     relpath: municipal/edmonton-ab/financial-annual-report-2025-compressed_0.pdf
   file:
     format: pdf
-  status: planned
+    sha256: 42c9d745a1925a265ec20ce802f2c58db7965812ff7c1c8bf7ef5af5723c2538
+    bytes: 14777495
+  status: downloaded
   tags:
   - municipal
   - annual_report
@@ -905,7 +918,7 @@ documents:
     language: en
   source:
     url: https://www.edmonton.ca/sites/default/files/public-files/documents/financial-annual-report-financial-statements-2025-compressed.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Edmonton
   download:
     method: script
@@ -913,7 +926,9 @@ documents:
     relpath: municipal/edmonton-ab/financial-annual-report-financial-statements-2025-compressed.pdf
   file:
     format: pdf
-  status: planned
+    sha256: 815245897b3a0b73c79bae89b1a4bfedb4e871a34eff1be91a15d0e85fca4a62
+    bytes: 497418
+  status: downloaded
   tags:
   - municipal
   - financial_statement
@@ -938,7 +953,7 @@ documents:
     language: en
   source:
     url: https://reginafiles.blob.core.windows.net/media/2025%20Annual%20Report.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Regina
   download:
     method: script
@@ -946,7 +961,9 @@ documents:
     relpath: municipal/regina-sk/2025 Annual Report.pdf
   file:
     format: pdf
-  status: planned
+    sha256: 9b19d9aebb65003817ba530b135a8d1c7ed5cb029c362e4ef7a1647763f7fd4d
+    bytes: 39646394
+  status: downloaded
   tags:
   - municipal
   - annual_report
@@ -972,7 +989,7 @@ documents:
     language: en
   source:
     url: https://reginafiles.blob.core.windows.net/media/2025%20Public%20Accounts.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Regina
   download:
     method: script
@@ -980,7 +997,9 @@ documents:
     relpath: municipal/regina-sk/2025 Public Accounts.pdf
   file:
     format: pdf
-  status: planned
+    sha256: b143c57707c254a91ba04ae80e8c017f636b59497cc80d4d71b1f5a965cfaf7e
+    bytes: 11674670
+  status: downloaded
   tags:
   - municipal
   - public_accounts
@@ -1005,7 +1024,7 @@ documents:
     language: en
   source:
     url: https://legacy.winnipeg.ca/finance/files/2025AnnualReport.pdf
-    retrieved_at: '2026-11-27'
+    retrieved_at: '2026-11-28'
     publisher: City of Winnipeg
   download:
     method: script
@@ -1013,7 +1032,9 @@ documents:
     relpath: municipal/winnipeg-mb/2025AnnualReport.pdf
   file:
     format: pdf
-  status: planned
+    sha256: ce53b46e8cd8995476215e99dd166190ffadb1dfa01943ab5d644ddff1a5da0b
+    bytes: 8516128
+  status: downloaded
   tags:
   - municipal
   - annual_report
